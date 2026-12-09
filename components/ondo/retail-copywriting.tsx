@@ -40,7 +40,7 @@ const webDiscoveryReasons = [
   },
   {
     label: "Show, don\u2019t tell",
-    body: "The copy stays short because the product walkthrough does the explaining. I filmed it in ScreenFlow so people could watch the feature work instead of reading about it.",
+    body: "I wrote the post and proposed the approach: keep the copy short and let a product walkthrough do the explaining, so people watch the feature work instead of reading about it.",
   },
   {
     label: "Cutting through the noise",
