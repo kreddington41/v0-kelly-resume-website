@@ -20,7 +20,7 @@ const campaignBrief = [
   },
   {
     label: "Why it matters",
-    body: "In a category full of hype, authenticity is what earns attention and trust. The questions, response prompts, lighting, and framing all had to work toward the same feeling, and that kind of detail is part of the copywriter's job.",
+    body: "Authenticity is what earns attention and trust. The questions, response prompts, lighting, and framing all had to work toward the same feeling, and that kind of detail is part of the copywriter's job.",
   },
   {
     label: "Production",
