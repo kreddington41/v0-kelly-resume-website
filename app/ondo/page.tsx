@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import { CryptoCopywriting } from "@/components/crypto-copywriting"
 import { VideoCampaigns } from "@/components/ondo/video-campaigns"
 import { OndoHero } from "@/components/ondo/ondo-hero"
 import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
@@ -37,21 +36,17 @@ export default function OndoPage() {
 
         <OndoHero />
 
-        <div className="mt-6 overflow-hidden rounded-2xl border border-white/15">
-          <CryptoCopywriting />
-        </div>
-
         <Kraken360Launch />
 
-        <FreeYourFiat />
-
         <VideoCampaigns />
-
-        <VoiceSystems />
 
         <RetailCopywriting />
 
         <RetailLifecycle />
+
+        <VoiceSystems />
+
+        <FreeYourFiat />
 
         <WhyOndo />
 
