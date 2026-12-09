@@ -11,14 +11,13 @@ export function OndoHero() {
       </h1>
 
       <p className="mt-5 max-w-3xl text-xl font-medium leading-snug text-white text-balance sm:text-2xl">
-        Words that resonate with retail, build authority with institutions, and compel action with both audiences.
+        Words that resonate with retail, build authority with institutions, and move both to act.
       </p>
 
       <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85 text-pretty">
   I take complex financial and technical ideas and make them simple, accurate, and memorable. My experience
   across a regulated asset manager (WisdomTree), a Tier 1 global crypto exchange (Kraken), and a blockchain
-  foundation (Solana Foundation) allows me to bring both institutional and retail perspectives to financial
-  product messaging that&apos;s as precise as it is persuasive.
+  foundation (Solana Foundation) means my financial product messaging is as precise as it is persuasive.
       </p>
     </section>
   )
