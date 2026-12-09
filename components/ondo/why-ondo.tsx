@@ -10,9 +10,13 @@ export function WhyOndo() {
           From <span className="font-medium text-white">WisdomTree&apos;s</span> mission to put traditional
           securities onchain, to <span className="font-medium text-white">Kraken&apos;s</span> push to accelerate
           the global adoption of crypto, to <span className="font-medium text-white">Solana&apos;s</span> internet
-          capital markets, every team I&apos;ve written for has been building toward the same thing.{" "}
-          <span className="font-medium text-red-400">Ondo Finance</span> is where it comes together: an open
-          economy where institutional-grade assets are available to everyone.
+          capital markets, every team I&apos;ve written for has been building toward the same thing.
+        </p>
+        <p className="mt-6 text-lg leading-8 text-pretty text-white/80">
+          <span className="font-medium text-red-400">Ondo Finance</span> is where it comes together:
+        </p>
+        <p className="mt-3 text-2xl font-semibold tracking-tight text-balance text-white sm:text-3xl">
+          An open economy where institutional-grade assets are available to everyone.
         </p>
       </div>
 
