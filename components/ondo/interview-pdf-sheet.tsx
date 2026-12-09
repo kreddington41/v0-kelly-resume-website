@@ -1,9 +1,21 @@
 "use client"
 
-import { ArrowUpRight, FileText } from "lucide-react"
+import { FileText } from "lucide-react"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 
-export function InterviewPdfSheet({ pdf, company, founder }: { pdf: string; company: string; founder: string }) {
+const pageCounts: Record<string, number> = {
+  fomo: 4,
+  backpack: 3,
+  kamino: 3,
+  kast: 3,
+  solmate: 4,
+}
+
+export function InterviewPdfSheet({ slug, company, founder }: { slug: string; company: string; founder: string }) {
+  const pages = Array.from({ length: pageCounts[slug] ?? 0 }, (_, i) => `/interview-guides/${slug}-${i + 1}.png`)
+
+  if (pages.length === 0) return null
+
   return (
     <Sheet>
       <SheetTrigger asChild>
@@ -12,7 +24,7 @@ export function InterviewPdfSheet({ pdf, company, founder }: { pdf: string; comp
           className="flex items-center gap-2 rounded-full border border-red-500/60 bg-red-600/10 px-3 py-1.5 text-sm font-medium text-red-200 transition-colors hover:bg-red-600 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
         >
           <FileText className="size-4" aria-hidden="true" />
-          View full interview guide (PDF)
+          View full interview guide
         </button>
       </SheetTrigger>
       <SheetContent
@@ -21,24 +33,21 @@ export function InterviewPdfSheet({ pdf, company, founder }: { pdf: string; comp
       >
         <SheetHeader className="border-b border-white/10 pr-12">
           <SheetTitle className="text-white">{company} interview guide</SheetTitle>
-          <SheetDescription className="flex flex-wrap items-center justify-between gap-2 text-white/70">
-            <span>Questions and response prompts prepared for {founder}</span>
-            <a
-              href={pdf}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1 font-medium text-red-300 hover:text-red-200"
-            >
-              Open in new tab
-              <ArrowUpRight className="size-4" aria-hidden="true" />
-            </a>
+          <SheetDescription className="text-white/70">
+            Questions and response prompts prepared for {founder}
           </SheetDescription>
         </SheetHeader>
-        <iframe
-          src={`${pdf}#view=FitH`}
-          title={`${company} interview guide PDF`}
-          className="min-h-0 w-full flex-1 bg-white"
-        />
+        <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto bg-neutral-900 p-4">
+          {pages.map((src, i) => (
+            <img
+              key={src}
+              src={src || "/placeholder.svg"}
+              alt={`${company} interview guide, page ${i + 1} of ${pages.length}`}
+              loading={i === 0 ? "eager" : "lazy"}
+              className="h-auto w-full rounded-sm shadow-lg"
+            />
+          ))}
+        </div>
       </SheetContent>
     </Sheet>
   )

@@ -14,7 +14,7 @@ export type FounderSlide = {
   href: string
   embed: ReactNode
   guide?: InterviewGuide
-  pdf?: string
+  guideSlug?: string
 }
 
 export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
@@ -69,7 +69,9 @@ export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
             <p className="text-sm leading-6 text-white/75">{active.descriptor}</p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
-          {active.pdf ? <InterviewPdfSheet pdf={active.pdf} company={active.company} founder={active.founder} /> : null}
+          {active.guideSlug ? (
+            <InterviewPdfSheet slug={active.guideSlug} company={active.company} founder={active.founder} />
+          ) : null}
           <a
             href={active.href}
             target="_blank"
