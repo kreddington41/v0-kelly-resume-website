@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { CryptoCopywriting } from "@/components/crypto-copywriting"
 import { VideoCampaigns } from "@/components/ondo/video-campaigns"
 import { OndoHero } from "@/components/ondo/ondo-hero"
+import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
 import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
@@ -102,6 +103,8 @@ export default function OndoPage() {
             The crypto-native rewrite of the WisdomTree Prime homepage, before and after, is at the top of this page.
           </p>
         </WorkSection>
+
+        <RetailLifecycle />
 
         <WorkSection
           id="campaigns-web"
