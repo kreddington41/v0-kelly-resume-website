@@ -5,6 +5,7 @@ import { OndoHero } from "@/components/ondo/ondo-hero"
 import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
 import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
 import { VoiceSystems } from "@/components/ondo/voice-systems"
+import { FreeYourFiat } from "@/components/ondo/free-your-fiat"
 
 export const metadata: Metadata = {
   title: "Copywriting for Ondo Finance | Kelly Reddington",
@@ -39,6 +40,8 @@ export default function OndoPage() {
         </div>
 
         <Kraken360Launch />
+
+        <FreeYourFiat />
 
         <VideoCampaigns />
 
