@@ -4,6 +4,7 @@ import { VideoCampaigns } from "@/components/ondo/video-campaigns"
 import { OndoHero } from "@/components/ondo/ondo-hero"
 import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
 import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
+import { VoiceSystems } from "@/components/ondo/voice-systems"
 import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
@@ -66,26 +67,7 @@ export default function OndoPage() {
 
         <VideoCampaigns />
 
-        <WorkSection
-          id="voice-ai-systems"
-          label="Voice & AI systems"
-          heading="Brand voice, codified into AI workflows"
-          asset={
-            <PlaceholderAsset
-              title="Voice guidelines + Claude skill"
-              note="Swap in a screenshot of the brand voice guidelines and the custom Claude skill or GPT workflow built from them."
-            />
-          }
-        >
-          <p>
-            Defined brand voice guidelines and codified them into custom Claude skills and GPT workflows to scale output
-            without losing accuracy.
-          </p>
-          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
-            [Placeholder] A line on how the system kept terminology, disclosures, and tone consistent across writers and
-            channels.
-          </p>
-        </WorkSection>
+        <VoiceSystems />
 
         <RetailLifecycle />
 
