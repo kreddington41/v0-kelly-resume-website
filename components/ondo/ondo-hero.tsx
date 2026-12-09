@@ -3,7 +3,7 @@ export function OndoHero() {
     <section className="py-8 sm:py-12">
       <div className="mb-8 flex items-center gap-3 text-xs font-medium tracking-[0.24em] text-red-300 uppercase">
         <span className="h-px w-10 bg-red-500" />
-        Written for Ondo Finance
+        Prepared for Ondo Finance
       </div>
 
       <h1 className="max-w-4xl text-4xl font-semibold leading-[1.02] tracking-[-0.04em] text-balance sm:text-5xl lg:text-6xl">
