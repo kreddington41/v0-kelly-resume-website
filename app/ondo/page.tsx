@@ -6,7 +6,6 @@ import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
 import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
 import { VoiceSystems } from "@/components/ondo/voice-systems"
 import { JobBrief } from "@/components/ondo/job-brief"
-import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
   title: "Copywriting for Ondo Finance | Kelly Reddington",
@@ -19,30 +18,6 @@ export const metadata: Metadata = {
 }
 
 const footerYear = new Date().getFullYear()
-
-const RESUME_URL =
-  "https://www.canva.com/design/DAGCiqwnmWA/wOVV_p2Py1HdGIi7_5QI9w/view?utm_content=DAGCiqwnmWA&utm_campaign=designshare&utm_medium=embeds&utm_source=link"
-
-const ecosystemPartners = ["Kamino", "Sunrise", "fomo", "Backpack", "Reap", "KAST", "BitGo"]
-
-const specOutline = [
-  {
-    title: "What it is",
-    body: "[Placeholder] One or two sentences that define the product with no jargon: a token that represents a share of a fund holding short-term U.S. Treasuries.",
-  },
-  {
-    title: "How it works",
-    body: "[Placeholder] The path from dollars to token: what backs it, how yield accrues, how minting and redemption work, and where it lives onchain.",
-  },
-  {
-    title: "Who can access it",
-    body: "[Placeholder] Eligibility in plain terms: investor qualifications, KYC requirements, and jurisdictions, written so nobody has to guess whether it applies to them.",
-  },
-  {
-    title: "The risks",
-    body: "[Placeholder] Stated up front rather than buried: interest rate, smart contract, liquidity, counterparty, and regulatory risk, each in one clear line.",
-  },
-]
 
 export default function OndoPage() {
   return (
@@ -79,55 +54,6 @@ export default function OndoPage() {
 
         <RetailLifecycle />
 
-        <WorkSection
-          id="tokenization-storytelling"
-          label="Tokenization storytelling"
-          heading="Solana Foundation"
-          brief={["Familiarity with tokenization, real-world assets, or blockchain concepts."]}
-          asset={
-            <PlaceholderAsset
-              title="Editorial + video scripts"
-              note="Swap in the tokenized equities editorial, Breakpoint messaging, or a partner video."
-            />
-          }
-        >
-          <p>
-            Launch messaging, editorial storytelling for tokenized equities, quantum readiness, Breakpoint event
-            messaging, and video scripts for ecosystem partners.
-          </p>
-          <ul className="flex flex-wrap gap-2" aria-label="Ecosystem partners">
-            {ecosystemPartners.map((partner) => (
-              <li
-                key={partner}
-                className="rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-sm leading-6 text-white/90"
-              >
-                {partner}
-              </li>
-            ))}
-          </ul>
-        </WorkSection>
-
-        <section id="spec-piece" aria-labelledby="spec-piece-heading" className="mt-16 border-t border-white/15 pt-10">
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Spec piece for Ondo</p>
-            <h2 id="spec-piece-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-              Tokenized Treasuries, explained in plain language
-            </h2>
-            <p className="mt-5 leading-8 text-white/85">
-              [Placeholder] A short, plain-language explainer of one Ondo product, written for someone smart who has
-              never heard the phrase &quot;real-world assets.&quot;
-            </p>
-          </div>
-          <ol className="mt-10 grid gap-4 sm:grid-cols-2">
-            {specOutline.map((item) => (
-              <li key={item.title} className="rounded-2xl border border-white/15 bg-white/[0.06] p-6">
-                <h3 className="text-lg font-semibold text-white">{item.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-white/75">{item.body}</p>
-              </li>
-            ))}
-          </ol>
-        </section>
-
         <section id="why-ondo" aria-labelledby="why-ondo-heading" className="mt-16 border-t border-white/15 pt-10">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Why Ondo</p>
@@ -144,14 +70,6 @@ export default function OndoPage() {
                 className="rounded-full bg-red-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-red-500"
               >
                 kreddington41@gmail.com
-              </a>
-              <a
-                href={RESUME_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-red-400 hover:text-red-400"
-              >
-                View resume
               </a>
               <a
                 href="https://www.linkedin.com/in/kellyreddington"
