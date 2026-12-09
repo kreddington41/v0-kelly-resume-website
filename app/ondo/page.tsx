@@ -68,6 +68,10 @@ export default function OndoPage() {
           </p>
         </section>
 
+        <div className="mt-10 overflow-hidden rounded-2xl border border-white/15">
+          <CryptoCopywriting />
+        </div>
+
         <WorkSection
           id="voice-ai-systems"
           label="Voice & AI systems"
@@ -105,13 +109,9 @@ export default function OndoPage() {
             and Connect, all cleared through legal &amp; compliance review.
           </p>
           <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
-            Below: the crypto-native rewrite of the WisdomTree Prime homepage, before and after.
+            The crypto-native rewrite of the WisdomTree Prime homepage, before and after, is at the top of this page.
           </p>
         </WorkSection>
-
-        <div className="mt-10 overflow-hidden rounded-2xl border border-white/15">
-          <CryptoCopywriting />
-        </div>
 
         <WorkSection
           id="campaigns-web"
