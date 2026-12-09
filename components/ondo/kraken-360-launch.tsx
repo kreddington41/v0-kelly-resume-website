@@ -1,5 +1,6 @@
 import { Suspense } from "react"
 import { Tweet } from "react-tweet"
+import { JobBrief } from "@/components/ondo/job-brief"
 
 const TWEET_ID = "2049881465811251663"
 
@@ -62,6 +63,11 @@ export function Kraken360Launch() {
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-center">
         <div className="flex flex-col gap-8">
           <div>
+            <JobBrief
+              quotes={[
+                "Develop campaign concepts and collaborate with designers and art directors to bring them to life, from first idea to launch.",
+              ]}
+            />
             <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Campaigns</p>
             <h2 id="kraken-360-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
               Kraken 360 launch

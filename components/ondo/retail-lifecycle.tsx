@@ -1,3 +1,5 @@
+import { JobBrief } from "@/components/ondo/job-brief"
+
 const primaryWork = [
   {
     kicker: "Written by me for retail investors",
@@ -48,6 +50,12 @@ export function RetailLifecycle() {
     >
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
         <div className="flex flex-col lg:sticky lg:top-10">
+          <JobBrief
+            quotes={[
+              "Write customer-facing and retail messaging that clearly explains what a product is, how it works, who can access it, and what the risks are.",
+              "Work closely with legal and compliance to keep every claim accurate and within regulatory guidelines.",
+            ]}
+          />
           <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Retail App Store copy</p>
           <h2
             id="retail-lifecycle-heading"

@@ -5,6 +5,7 @@ import { OndoHero } from "@/components/ondo/ondo-hero"
 import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
 import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
 import { VoiceSystems } from "@/components/ondo/voice-systems"
+import { JobBrief } from "@/components/ondo/job-brief"
 import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
@@ -59,7 +60,14 @@ export default function OndoPage() {
 
         <OndoHero />
 
-        <div className="mt-10 overflow-hidden rounded-2xl border border-white/15">
+        <JobBrief
+          className="mt-4"
+          quotes={[
+            "Break down complex ideas, such as tokenization, onchain settlement, and yield, into plain language with no filler or jargon.",
+          ]}
+        />
+
+        <div className="mt-6 overflow-hidden rounded-2xl border border-white/15">
           <CryptoCopywriting />
         </div>
 
@@ -75,6 +83,7 @@ export default function OndoPage() {
           id="tokenization-storytelling"
           label="Tokenization storytelling"
           heading="Solana Foundation"
+          brief={["Familiarity with tokenization, real-world assets, or blockchain concepts."]}
           asset={
             <PlaceholderAsset
               title="Editorial + video scripts"

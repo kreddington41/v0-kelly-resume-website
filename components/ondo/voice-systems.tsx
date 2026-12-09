@@ -1,3 +1,5 @@
+import { JobBrief } from "@/components/ondo/job-brief"
+
 const agents = [
   {
     name: "Phil",
@@ -39,6 +41,12 @@ export function VoiceSystems() {
       className="mt-16 border-t border-white/15 pt-10"
     >
       <div className="flex max-w-3xl flex-col">
+        <JobBrief
+          quotes={[
+            "Build and maintain Ondo's voice and tone guidelines, so every channel sounds consistently like us.",
+            "Use AI tools thoughtfully to move faster without losing accuracy or voice.",
+          ]}
+        />
         <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Voice & AI systems</p>
         <h2
           id="voice-ai-systems-heading"

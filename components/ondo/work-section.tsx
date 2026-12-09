@@ -1,4 +1,5 @@
 import type { ReactNode } from "react"
+import { JobBrief } from "@/components/ondo/job-brief"
 
 type WorkSectionProps = {
   id: string
@@ -6,13 +7,15 @@ type WorkSectionProps = {
   heading: string
   children: ReactNode
   asset?: ReactNode
+  brief?: string[]
 }
 
-export function WorkSection({ id, label, heading, children, asset }: WorkSectionProps) {
+export function WorkSection({ id, label, heading, children, asset, brief }: WorkSectionProps) {
   return (
     <section id={id} aria-labelledby={`${id}-heading`} className="mt-16 border-t border-white/15 pt-10">
       <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(320px,1.1fr)] lg:items-start">
         <div>
+          {brief ? <JobBrief quotes={brief} /> : null}
           <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">{label}</p>
           <h2 id={`${id}-heading`} className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
             {heading}
