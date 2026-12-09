@@ -88,6 +88,9 @@ export function FreeYourFiat() {
 
       <div className="mt-12 flex flex-col gap-4">
         <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">Creative direction from the brief</p>
+  <p className="max-w-3xl text-base leading-relaxed text-pretty text-white/80">
+    Playful on purpose. Most finance marketing is either stiff or loud, so I briefed the agency on characters instead: dollars with faces, a Minuteman on the run, cows out to pasture. The humor makes a dry idea, moving cash out of a bank and onchain, easy to get at a glance and fun to share, while the copy carries the accuracy.
+  </p>
         <div className="grid gap-4 md:grid-cols-3">
           {visuals.map((visual) => (
             <figure key={visual.src} className="flex flex-col gap-3">
