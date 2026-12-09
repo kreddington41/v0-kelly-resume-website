@@ -198,3 +198,17 @@
 .underline-divider {
   margin-top: 1.5rem !important;
 }
+
+/* Match the react-tweet embed to the Ondo page palette */
+.ondo-tweet .react-tweet-theme {
+  --tweet-bg-color: #000 !important;
+  --tweet-bg-color-hover: #0a0a0a !important;
+  --tweet-border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  --tweet-color-blue-primary: #f87171 !important;
+  --tweet-color-blue-primary-hover: #fca5a5 !important;
+  --tweet-color-blue-secondary: #f87171 !important;
+  --tweet-color-blue-secondary-hover: rgba(248, 113, 113, 0.1) !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+}
