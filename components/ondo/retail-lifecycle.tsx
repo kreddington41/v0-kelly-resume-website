@@ -1,13 +1,11 @@
 
 const primaryWork = [
   {
-    kicker: "Written by me for retail investors",
-    title: "App Store listings",
+      title: "App Store listings",
     body: "App Store and Google Play listings that explain a regulated product to a retail investor in a few hundred characters. I owned the copy, metadata, and keyword strategy, which reached #1 rankings for multiple target keywords, and A/B tested messaging to lift installs.",
   },
   {
-    kicker: "Written by me for retail investors",
-    title: "App Store image copy",
+      title: "App Store image copy",
     body: "The headlines and supporting lines on every screenshot. Each frame had a few words to land one benefit, from onchain gold to sending across chains, for someone scrolling past at a glance.",
   },
 ]
@@ -68,8 +66,7 @@ export function RetailLifecycle() {
           <div className="mt-8 flex max-w-xl flex-col gap-6">
             {primaryWork.map((item) => (
               <article key={item.title} className="flex flex-col gap-2 rounded-2xl border border-white/15 bg-white/[0.04] p-6">
-                <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">{item.kicker}</p>
-                <h3 className="text-xl font-semibold tracking-tight text-white">{item.title}</h3>
+                              <h3 className="text-xl font-semibold tracking-tight text-white">{item.title}</h3>
                 <p className="leading-7 text-white/85">{item.body}</p>
               </article>
             ))}
