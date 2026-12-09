@@ -46,6 +46,16 @@ function ReasonList({ items }: { items: { label: string; body: string }[] }) {
   )
 }
 
+function CardIntro({ kicker, title, body }: { kicker: string; title: React.ReactNode; body: string }) {
+  return (
+    <div className="flex flex-col gap-2">
+      <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">{kicker}</p>
+      <h3 className="text-2xl font-semibold tracking-tight text-balance text-white">{title}</h3>
+      <p className="leading-7 text-pretty text-white/80">{body}</p>
+    </div>
+  )
+}
+
 export function RetailCopywriting() {
   return (
     <section
@@ -62,59 +72,51 @@ export function RetailCopywriting() {
         through compliance. Here are two examples from fomo.
       </p>
 
-      <div className="mt-10 grid gap-6 lg:grid-cols-2">
-        <article className="flex flex-col gap-6 rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-8">
-          <div className="flex flex-col gap-2">
-            <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">Brand positioning</p>
-            <h3 className="text-2xl font-semibold tracking-tight text-balance text-white">
-              &ldquo;A trading app for the rest of us.&rdquo;
-            </h3>
-            <p className="leading-7 text-white/80">
-              My suggestion to the fomo team for a reply under the Solana Foundation post featuring Paul Erlanger.
-            </p>
-          </div>
-
-          <div className="overflow-hidden rounded-xl border border-white/15">
-            <Image
-              src="/images/ondo/retail/fomo-rest-of-us.png"
-              alt="A post from the verified fomo account on X, dated October 22, that reads: A trading app for the rest of us."
-              width={1284}
-              height={168}
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="h-auto w-full"
+      <div className="mt-10 flex flex-col gap-6">
+        <article className="grid gap-8 rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-8 lg:grid-cols-2 lg:gap-12">
+          <div className="flex flex-col gap-6">
+            <CardIntro
+              kicker="Brand positioning"
+              title={<>&ldquo;A trading app for the rest of us.&rdquo;</>}
+              body="My suggestion to the fomo team for a reply under the Solana Foundation post featuring Paul Erlanger."
             />
+            <div className="overflow-hidden rounded-xl border border-white/15">
+              <Image
+                src="/images/ondo/retail/fomo-rest-of-us.png"
+                alt="A post from the verified fomo account on X, dated October 22, that reads: A trading app for the rest of us."
+                width={1284}
+                height={168}
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
           </div>
-
           <ReasonList items={restOfUsReasons} />
         </article>
 
-        <article className="flex flex-col gap-6 rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-8">
-          <div className="flex flex-col gap-2">
-            <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">Feature launch</p>
-            <h3 className="text-2xl font-semibold tracking-tight text-balance text-white">TWAP orders on fomo</h3>
-            <p className="leading-7 text-white/80">
-              A feature thread that explains a pro trading tool to a retail audience and handles the compliance
-              details in the same thread.
-            </p>
+        <article className="grid gap-8 rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-8 lg:grid-cols-2 lg:gap-12">
+          <div className="flex flex-col gap-6">
+            <CardIntro
+              kicker="Feature launch"
+              title="TWAP orders on fomo"
+              body="A feature thread that explains a pro trading tool to a retail audience and handles the compliance details in the same thread."
+            />
+            <div data-theme="dark" className="ondo-tweet">
+              <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-white/[0.04]" aria-hidden="true" />}>
+                <Tweet id="2117349665377333708" />
+              </Suspense>
+            </div>
+            <a
+              href="https://x.com/fomo/status/2117349665377333708"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-red-400/60 hover:bg-red-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
+            >
+              View the thread on X
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
           </div>
-
-  <div data-theme="dark" className="ondo-tweet">
-  <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-white/[0.04]" aria-hidden="true" />}>
-  <Tweet id="2117349665377333708" />
-  </Suspense>
-  </div>
-
-  <a
-  href="https://x.com/fomo/status/2117349665377333708"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-red-400/60 hover:bg-red-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
-          >
-            View the thread on X
-            <ArrowUpRight className="size-4" aria-hidden="true" />
-            <span className="sr-only">(opens in a new tab)</span>
-          </a>
-
           <ReasonList items={twapReasons} />
         </article>
       </div>
