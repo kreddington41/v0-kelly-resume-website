@@ -73,6 +73,8 @@ export default function OndoPage() {
           <CryptoCopywriting />
         </div>
 
+        <VideoCampaigns />
+
         <WorkSection
           id="voice-ai-systems"
           label="Voice & AI systems"
@@ -160,8 +162,6 @@ export default function OndoPage() {
             ))}
           </ul>
         </WorkSection>
-
-        <VideoCampaigns />
 
         <section id="spec-piece" aria-labelledby="spec-piece-heading" className="mt-16 border-t border-white/15 pt-10">
           <div className="max-w-3xl">

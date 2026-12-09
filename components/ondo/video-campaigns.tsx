@@ -1,45 +1,65 @@
-import { ArrowUpRight } from "lucide-react"
+import { Suspense } from "react"
+import { Tweet } from "react-tweet"
+import { FounderSlideshow, type FounderSlide } from "@/components/ondo/founder-slideshow"
 
 const disciplines = ["Scripts & response prompts", "Product marketing", "Campaign concepting", "Creative direction"]
 
 const videos = [
   {
+    id: "2113299345449820362",
     founder: "Paul Erlanger",
     company: "fomo",
     descriptor: "The trading app for the rest of us",
-    href: "https://x.com/solana/status/2113299345449820362",
   },
   {
-    founder: "Cheryl Chan",
-    company: "Kamino",
-    descriptor: "Onchain lending and liquidity",
-    href: "https://x.com/solana/status/2117610248823345516",
-  },
-  {
-    founder: "Keren Maimon & Ron Sade",
-    company: "SolMate",
-    descriptor: "Ecosystem builders on Solana",
-    href: "https://x.com/solana/status/2120509347323351042",
-  },
-  {
+    id: "2125591355401609527",
     founder: "Armani",
     company: "Backpack",
     descriptor: "Exchange and wallet",
-    href: "https://x.com/solana/status/2125591355401609527",
   },
   {
+    id: "2117610248823345516",
+    founder: "Cheryl Chan",
+    company: "Kamino",
+    descriptor: "Onchain lending and liquidity",
+  },
+  {
+    id: "2127704271449674055",
     founder: "Raags",
     company: "KAST",
     descriptor: "Stablecoin banking and cards",
-    href: "https://x.com/solana/status/2127704271449674055",
+  },
+  {
+    id: "2120509347323351042",
+    founder: "Keren Maimon & Ron Sade",
+    company: "SolMate",
+    descriptor: "Ecosystem builders on Solana",
   },
 ]
 
+function EmbedLoading() {
+  return (
+    <div className="flex aspect-[4/5] w-full items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-sm text-white/60">
+      Loading post...
+    </div>
+  )
+}
+
 export function VideoCampaigns() {
+  const slides: FounderSlide[] = videos.map((video) => ({
+    ...video,
+    href: `https://x.com/solana/status/${video.id}`,
+    embed: (
+      <Suspense fallback={<EmbedLoading />}>
+        <Tweet id={video.id} />
+      </Suspense>
+    ),
+  }))
+
   return (
     <section id="video-campaigns" aria-labelledby="video-campaigns-heading" className="mt-16 border-t border-white/15 pt-10">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(320px,1.1fr)] lg:items-start">
-        <div>
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
+        <div className="lg:sticky lg:top-10">
           <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Video campaigns</p>
           <h2 id="video-campaigns-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
             Solana ecosystem founder stories
@@ -71,34 +91,7 @@ export function VideoCampaigns() {
           </div>
         </div>
 
-        <div>
-          <p className="mb-3 text-xs font-semibold tracking-[0.2em] text-white/60 uppercase">Published episodes</p>
-          <ul className="flex flex-col gap-3">
-            {videos.map((video) => (
-              <li key={video.href}>
-                <a
-                  href={video.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/[0.04] px-5 py-4 transition-colors hover:border-red-400/60 hover:bg-white/[0.07] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
-                >
-                  <div className="flex flex-col gap-1">
-                    <span className="text-lg font-semibold text-white">
-                      {video.company}
-                      <span className="font-normal text-white/60"> with {video.founder}</span>
-                    </span>
-                    <span className="text-sm leading-6 text-white/75">{video.descriptor}</span>
-                  </div>
-                  <span className="flex shrink-0 items-center gap-1 text-sm font-medium text-red-300 group-hover:text-red-200">
-                    Watch on X
-                    <ArrowUpRight className="size-4" aria-hidden="true" />
-                    <span className="sr-only">(opens in a new tab)</span>
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <FounderSlideshow slides={slides} />
       </div>
     </section>
   )
