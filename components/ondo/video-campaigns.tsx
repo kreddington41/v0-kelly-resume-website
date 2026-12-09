@@ -5,6 +5,29 @@ import { interviewGuides } from "@/components/ondo/interview-guides"
 
 const disciplines = ["Scripts & response prompts", "Product marketing", "Campaign concepting", "Creative direction"]
 
+const campaignBrief = [
+  {
+    label: "Objective",
+    body: "Tell two brand stories at once: Solana as the place to build, and the builders themselves. Founders get a platform to grow their audience, share their wins, and show the people behind the product.",
+  },
+  {
+    label: "Format",
+    body: "Made for the feed first. Each episode is a social-native asset, cut to hold attention in a scroll and to feel like a real person talking rather than a polished brand spot.",
+  },
+  {
+    label: "Creative approach",
+    body: "A personal sit-down interview with soft lighting and close camera placement, so it feels like an intimate coffee chat. The viewer sits in the room as part of the conversation rather than an audience to it. Future-conscious, but grounded in real-world building.",
+  },
+  {
+    label: "Why it matters",
+    body: "In a category full of hype, authenticity is what earns attention and trust. The questions, response prompts, lighting, and framing all had to work toward the same feeling, and that kind of detail is part of the copywriter's job.",
+  },
+  {
+    label: "Production",
+    body: "Filmed over two days in a rented studio ahead of Breakpoint, about an hour per interview. More episodes are still moving through editing and approvals.",
+  },
+]
+
 const videos = [
   {
     id: "2113299345449820362",
@@ -67,20 +90,20 @@ export function VideoCampaigns() {
           <h2 id="video-campaigns-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
             Solana ecosystem founder stories
           </h2>
-          <div className="mt-5 flex max-w-xl flex-col gap-4 leading-8 text-white/85">
-            <p>
-              Worked with video production teams on Solana Foundation ecosystem videos that tell two brand stories at
-              once: Solana as the place to build, and the builders themselves. Founders get a platform to grow their
-              audience, share their wins, and show the people behind the product.
-            </p>
-            <p>
-              The brief was future-conscious, but grounded in real-world building. Camera placement puts the viewer in
-              the room with the founders, as part of the conversation rather than an audience to it.
-            </p>
-            <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
-              Filmed over two days in a rented studio ahead of Breakpoint, about an hour per interview. More episodes
-              are still moving through editing and approvals.
-            </p>
+          <p className="mt-5 max-w-xl leading-8 text-white/85">
+            Social-native video assets built with Solana Foundation&apos;s production team to humanize the builders on
+            Solana and show them as they really are.
+          </p>
+          <dl className="mt-6 flex max-w-xl flex-col gap-5 border-t border-white/15 pt-6">
+            {campaignBrief.map((item) => (
+              <div key={item.label} className="flex flex-col gap-1.5">
+                <dt className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">{item.label}</dt>
+                <dd className="leading-7 text-white/85">{item.body}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="mt-6 flex max-w-xl flex-col gap-3">
+            <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">My role</p>
             <ul className="flex flex-wrap gap-2" aria-label="My role">
               {disciplines.map((discipline) => (
                 <li
