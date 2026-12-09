@@ -43,8 +43,8 @@ const webDiscoveryReasons = [
     body: "I wrote the post and proposed the approach: keep the copy short and let a product walkthrough do the explaining, so people watch the feature work instead of reading about it.",
   },
   {
-    label: "Cutting through the noise",
-    body: "Token discovery is overwhelming, with too much happening at once. Spam filtering was the most important part of this launch, so the post ends on it: the reason to trust what you find.",
+    label: "Built around the pain point",
+    body: "The real pain with discovery tools is filtering through the noise, so the post is structured around it. It announces the feature, then shows what's trending (\u201cfind new tokens and see what\u2019s moving now\u201d), then names the problem and fixes it in the same line: built-in spam filtering \u201cto cut through the noise.\u201d Calling out the pain directly is what builds trust, and it keeps the message short and clear.",
   },
 ]
 
