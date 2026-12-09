@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 const strategy = [
   {
     label: "The insight",
@@ -25,6 +27,27 @@ const excerpts = [
   {
     heading: "Freedom to Spend, Anywhere, Anytime",
     body: "Every purchase you make with your WisdomTree Prime Visa Debit card is a statement of independence and control over your money.",
+  },
+]
+
+const visuals = [
+  {
+    src: "/images/ondo/free-your-fiat/minuteman-dollar.png",
+    title: "The Minuteman dollar",
+    caption: "Fiat in a tricorn hat, breaking for freedom. The July 4th hook in one frame.",
+    alt: "A cartoon rolled-up dollar bill wearing a tricorn hat, running through a forest ahead of a line of redcoat soldiers.",
+  },
+  {
+    src: "/images/ondo/free-your-fiat/caged-vs-free.png",
+    title: "Caged vs. free range",
+    caption: "The whole argument as a split screen: cash stuck behind bars on one side, open pasture on the other.",
+    alt: "A split image: dollar bills piled behind iron bars in a grey cell on the left, and cheerful cartoon cows and a chicken in a sunny green field on the right.",
+  },
+  {
+    src: "/images/ondo/free-your-fiat/free-range.png",
+    title: "Free range fiat",
+    caption: "Dollars that roam. A playful visual metaphor for money that moves on your schedule.",
+    alt: "A cartoon cow whose body is a one-dollar bill, walking through a green pasture past a wooden sign that reads Free Range.",
   },
 ]
 
@@ -62,6 +85,30 @@ export function FreeYourFiat() {
           </div>
         ))}
       </dl>
+
+      <div className="mt-12 flex flex-col gap-4">
+        <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">Creative direction from the brief</p>
+        <div className="grid gap-4 md:grid-cols-3">
+          {visuals.map((visual) => (
+            <figure key={visual.src} className="flex flex-col gap-3">
+              <div className="overflow-hidden rounded-2xl border border-white/15">
+                <Image
+                  src={visual.src || "/placeholder.svg"}
+                  alt={visual.alt}
+                  width={1024}
+                  height={1024}
+                  sizes="(min-width: 768px) 33vw, 100vw"
+                  className="aspect-square h-auto w-full object-cover"
+                />
+              </div>
+              <figcaption className="flex flex-col gap-1">
+                <span className="font-semibold text-white">{visual.title}</span>
+                <span className="text-sm leading-6 text-white/70">{visual.caption}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
 
       <div className="mt-12 rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-8">
         <p className="text-xs font-semibold tracking-[0.18em] text-red-400 uppercase">From the landing page</p>
