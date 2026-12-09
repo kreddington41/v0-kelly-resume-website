@@ -87,26 +87,6 @@ export default function OndoPage() {
           </p>
         </WorkSection>
 
-        <WorkSection
-          id="product-ux-copy"
-          label="Product & UX copy"
-          heading="WisdomTree Prime and Connect"
-          asset={
-            <PlaceholderAsset
-              title="In-app UX copy"
-              note="Swap in screens of the retail and institutional flows in WisdomTree Prime and Connect."
-            />
-          }
-        >
-          <p>
-            Developed product messaging pillars and wrote retail and institutional in-app UX copy for WisdomTree Prime
-            and Connect, all cleared through legal &amp; compliance review.
-          </p>
-          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
-            The crypto-native rewrite of the WisdomTree Prime homepage, before and after, is at the top of this page.
-          </p>
-        </WorkSection>
-
         <RetailLifecycle />
 
         <WorkSection
