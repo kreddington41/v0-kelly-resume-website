@@ -1,4 +1,6 @@
+import { Suspense } from "react"
 import Image from "next/image"
+import { Tweet } from "react-tweet"
 import { ArrowUpRight } from "lucide-react"
 
 const restOfUsReasons = [
@@ -96,8 +98,14 @@ export function RetailCopywriting() {
             </p>
           </div>
 
-          <a
-            href="https://x.com/fomo/status/2117349665377333708"
+  <div data-theme="dark" className="[&_.react-tweet-theme]:!my-0 [&_.react-tweet-theme]:!w-full [&_.react-tweet-theme]:!max-w-none [&_.react-tweet-theme]:[--tweet-bg-color:#000] [&_.react-tweet-theme]:[--tweet-bg-color-hover:#0a0a0a] [&_.react-tweet-theme]:[--tweet-border:1px_solid_rgba(255,255,255,0.15)] [&_.react-tweet-theme]:[--tweet-color-blue-secondary:#f87171] [&_.react-tweet-theme]:[--tweet-color-blue-primary:#f87171]">
+  <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-white/[0.04]" aria-hidden="true" />}>
+  <Tweet id="2117349665377333708" />
+  </Suspense>
+  </div>
+
+  <a
+  href="https://x.com/fomo/status/2117349665377333708"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-red-400/60 hover:bg-red-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
