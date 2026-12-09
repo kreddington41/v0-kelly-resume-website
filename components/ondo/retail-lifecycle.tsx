@@ -20,12 +20,16 @@ const supportingWork = [
     body: "Alerts for new asset listings, feature launches, and timely prompts: one line on a lock screen that had to be accurate, compliant, and worth the tap.",
   },
   {
+    label: "Email",
+    body: "Email segmentation and drip flows for WisdomTree Prime. I also created and ran Kraken's institutional newsletter.",
+  },
+  {
     label: "Compliance",
     body: "Every word cleared legal and compliance review. Character limits, disclosures, and FINRA and SEC guardrails were part of the brief.",
   },
 ]
 
-const disciplines = ["ASO & metadata", "Screenshot copy", "In-app UX copy", "Push notifications", "A/B testing"]
+const disciplines = ["ASO & metadata", "Screenshot copy", "In-app UX copy", "Push notifications", "Email & drip flows", "A/B testing"]
 
 const storeAssets = [
   {
