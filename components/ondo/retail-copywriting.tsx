@@ -98,7 +98,7 @@ export function RetailCopywriting() {
             </p>
           </div>
 
-  <div data-theme="dark" className="[&_.react-tweet-theme]:!my-0 [&_.react-tweet-theme]:!w-full [&_.react-tweet-theme]:!max-w-none [&_.react-tweet-theme]:[--tweet-bg-color:#000] [&_.react-tweet-theme]:[--tweet-bg-color-hover:#0a0a0a] [&_.react-tweet-theme]:[--tweet-border:1px_solid_rgba(255,255,255,0.15)] [&_.react-tweet-theme]:[--tweet-color-blue-secondary:#f87171] [&_.react-tweet-theme]:[--tweet-color-blue-primary:#f87171]">
+  <div data-theme="dark" className="ondo-tweet">
   <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-white/[0.04]" aria-hidden="true" />}>
   <Tweet id="2117349665377333708" />
   </Suspense>
