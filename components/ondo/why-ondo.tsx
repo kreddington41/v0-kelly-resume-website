@@ -16,7 +16,8 @@ export function WhyOndo() {
           <span className="font-medium text-red-400">Ondo Finance</span> is where it comes together:
         </p>
         <p className="mt-3 text-2xl font-semibold tracking-tight text-balance text-white sm:text-3xl">
-          An open economy where institutional-grade assets are available to everyone.
+          An open economy where <span className="whitespace-nowrap">institutional-grade</span> assets are
+          available to everyone.
         </p>
       </div>
 
