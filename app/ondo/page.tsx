@@ -62,6 +62,8 @@ export default function OndoPage() {
           <CryptoCopywriting />
         </div>
 
+        <Kraken360Launch />
+
         <VideoCampaigns />
 
         <WorkSection
@@ -106,8 +108,6 @@ export default function OndoPage() {
         </WorkSection>
 
         <RetailLifecycle />
-
-        <Kraken360Launch />
 
         <WorkSection
           id="tokenization-storytelling"

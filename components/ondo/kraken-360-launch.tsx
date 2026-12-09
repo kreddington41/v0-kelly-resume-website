@@ -59,7 +59,7 @@ function EmbedLoading() {
 export function Kraken360Launch() {
   return (
     <section id="kraken-360" aria-labelledby="kraken-360-heading" className="mt-16 border-t border-white/15 pt-10">
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-center">
         <div className="flex flex-col gap-8">
           <div>
             <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Campaigns</p>
@@ -88,7 +88,10 @@ export function Kraken360Launch() {
           </div>
         </div>
 
-        <div className="dark lg:sticky lg:top-10" data-theme="dark">
+        <div
+          className="dark w-full [&_.react-tweet-theme]:!my-0 [&_.react-tweet-theme]:!w-full [&_.react-tweet-theme]:!max-w-none"
+          data-theme="dark"
+        >
           <Suspense fallback={<EmbedLoading />}>
             <Tweet id={TWEET_ID} />
           </Suspense>
