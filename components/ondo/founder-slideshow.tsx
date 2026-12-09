@@ -3,7 +3,6 @@
 import { useState, type ReactNode } from "react"
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react"
 import { InterviewGuidePanel } from "@/components/ondo/interview-guide-panel"
-import { InterviewPdfSheet } from "@/components/ondo/interview-pdf-sheet"
 import type { InterviewGuide } from "@/components/ondo/interview-guides"
 
 export type FounderSlide = {
@@ -68,10 +67,6 @@ export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
             </p>
             <p className="text-sm leading-6 text-white/75">{active.descriptor}</p>
           </div>
-          <div className="flex flex-wrap items-center gap-4">
-          {active.guideSlug ? (
-            <InterviewPdfSheet slug={active.guideSlug} company={active.company} founder={active.founder} />
-          ) : null}
           <a
             href={active.href}
             target="_blank"
@@ -82,14 +77,20 @@ export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
             <ArrowUpRight className="size-4" aria-hidden="true" />
             <span className="sr-only">(opens in a new tab)</span>
           </a>
-          </div>
         </div>
 
         <div key={active.id} data-theme="dark" className="founder-embed mx-auto w-full max-w-[550px]">
           {active.embed}
         </div>
 
-        {active.guide ? <InterviewGuidePanel key={`guide-${active.id}`} guide={active.guide} company={active.company} /> : null}
+        {active.guideSlug ? (
+          <InterviewGuidePanel
+            key={`guide-${active.id}`}
+            slug={active.guideSlug}
+            company={active.company}
+            founder={active.founder}
+          />
+        ) : null}
       </div>
 
       <div className="flex items-center justify-between border-t border-white/10 pt-4">
