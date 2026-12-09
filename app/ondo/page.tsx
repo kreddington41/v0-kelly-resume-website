@@ -40,9 +40,7 @@ const specOutline = [
 
 export default function OndoPage() {
   return (
-    <main className="relative isolate min-h-screen overflow-hidden bg-[#080808] text-white">
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_80%_8%,rgba(220,38,38,0.2),transparent_32%),radial-gradient(circle_at_8%_55%,rgba(127,29,29,0.14),transparent_30%)]" />
-      <div className="pointer-events-none absolute inset-0 -z-10 opacity-[0.05] [background-image:linear-gradient(rgba(255,255,255,0.18)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.18)_1px,transparent_1px)] [background-size:72px_72px] [mask-image:linear-gradient(to_bottom,black,transparent_78%)]" />
+    <main className="min-h-screen bg-black text-white">
 
       <div className="mx-auto w-full max-w-6xl px-6 py-8 sm:px-10 sm:py-10 lg:px-16">
         <header className="flex items-center justify-between">
@@ -62,7 +60,7 @@ export default function OndoPage() {
           <h1 className="max-w-3xl text-3xl font-semibold leading-[1.02] tracking-[-0.04em] text-balance sm:text-4xl lg:text-5xl">
             Copy for a regulated asset manager, a Tier 1 exchange, and a blockchain foundation.
           </h1>
-          <p className="mt-6 max-w-2xl leading-8 text-white/60 text-pretty">
+          <p className="mt-6 max-w-2xl leading-8 text-white/85 text-pretty">
             I&apos;ve written for WisdomTree, Kraken, and the Solana Foundation, which means I&apos;ve spent years at the
             exact intersection Ondo is building on: traditional finance moving onchain. Bringing real-world assets to
             everyone takes copy that is clear enough for retail, precise enough for institutions, and clean enough to
@@ -85,7 +83,7 @@ export default function OndoPage() {
             Defined brand voice guidelines and codified them into custom Claude skills and GPT workflows to scale output
             without losing accuracy.
           </p>
-          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/55">
+          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
             [Placeholder] A line on how the system kept terminology, disclosures, and tone consistent across writers and
             channels.
           </p>
@@ -106,12 +104,12 @@ export default function OndoPage() {
             Developed product messaging pillars and wrote retail and institutional in-app UX copy for WisdomTree Prime
             and Connect, all cleared through legal &amp; compliance review.
           </p>
-          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/55">
+          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
             Below: the crypto-native rewrite of the WisdomTree Prime homepage, before and after.
           </p>
         </WorkSection>
 
-        <div className="mt-10 overflow-hidden rounded-2xl border border-white/10">
+        <div className="mt-10 overflow-hidden rounded-2xl border border-white/15">
           <CryptoCopywriting />
         </div>
 
@@ -130,7 +128,7 @@ export default function OndoPage() {
             Collaborated with design teams on campaign concepts, emails, demand gen ads, and full website overhauls for
             WisdomTree Prime and Kraken Institutional.
           </p>
-          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/55">
+          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
             [Placeholder] A line on the brief, the audience, and what changed after launch.
           </p>
         </WorkSection>
@@ -154,7 +152,7 @@ export default function OndoPage() {
             {ecosystemPartners.map((partner) => (
               <li
                 key={partner}
-                className="rounded-full border border-white/10 bg-white/[0.035] px-3 py-1 text-sm leading-6 text-white/70"
+                className="rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-sm leading-6 text-white/90"
               >
                 {partner}
               </li>
@@ -162,34 +160,34 @@ export default function OndoPage() {
           </ul>
         </WorkSection>
 
-        <section id="spec-piece" aria-labelledby="spec-piece-heading" className="mt-16 border-t border-white/10 pt-10">
+        <section id="spec-piece" aria-labelledby="spec-piece-heading" className="mt-16 border-t border-white/15 pt-10">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Spec piece for Ondo</p>
             <h2 id="spec-piece-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
               Tokenized Treasuries, explained in plain language
             </h2>
-            <p className="mt-5 leading-8 text-white/60">
+            <p className="mt-5 leading-8 text-white/85">
               [Placeholder] A short, plain-language explainer of one Ondo product, written for someone smart who has
               never heard the phrase &quot;real-world assets.&quot;
             </p>
           </div>
           <ol className="mt-10 grid gap-4 sm:grid-cols-2">
             {specOutline.map((item) => (
-              <li key={item.title} className="rounded-2xl border border-white/10 bg-white/[0.035] p-6">
+              <li key={item.title} className="rounded-2xl border border-white/15 bg-white/[0.06] p-6">
                 <h3 className="text-lg font-semibold text-white">{item.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-white/55">{item.body}</p>
+                <p className="mt-3 text-sm leading-7 text-white/75">{item.body}</p>
               </li>
             ))}
           </ol>
         </section>
 
-        <section id="why-ondo" aria-labelledby="why-ondo-heading" className="mt-16 border-t border-white/10 pt-10">
+        <section id="why-ondo" aria-labelledby="why-ondo-heading" className="mt-16 border-t border-white/15 pt-10">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Why Ondo</p>
             <h2 id="why-ondo-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
               The work I&apos;ve been doing, at the place it matters most.
             </h2>
-            <p className="mt-5 leading-8 text-white/60">
+            <p className="mt-5 leading-8 text-white/85">
               [Placeholder] Why Ondo&apos;s mission to make institutional-grade assets accessible onchain is the natural
               next step after WisdomTree, Kraken, and Solana Foundation.
             </p>
@@ -204,7 +202,7 @@ export default function OndoPage() {
                 href={RESUME_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-white/80 transition-colors hover:border-red-400 hover:text-red-400"
+                className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-red-400 hover:text-red-400"
               >
                 View resume
               </a>
@@ -212,7 +210,7 @@ export default function OndoPage() {
                 href="https://www.linkedin.com/in/kellyreddington"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-white/80 transition-colors hover:border-red-400 hover:text-red-400"
+                className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-red-400 hover:text-red-400"
               >
                 LinkedIn
               </a>
@@ -220,8 +218,8 @@ export default function OndoPage() {
           </div>
         </section>
 
-        <footer className="mt-20 border-t border-white/10 pt-8 text-center">
-          <p className="text-gray-400">© {footerYear} Kelly Reddington. All rights reserved.</p>
+        <footer className="mt-20 border-t border-white/15 pt-8 text-center">
+          <p className="text-gray-300">© {footerYear} Kelly Reddington. All rights reserved.</p>
         </footer>
       </div>
     </main>
