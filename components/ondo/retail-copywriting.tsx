@@ -33,6 +33,46 @@ const twapReasons = [
   },
 ]
 
+const webDiscoveryReasons = [
+  {
+    label: "No jargon whatsoever",
+    body: "\u201cFind new tokens and see what\u2019s moving now.\u201d Anyone who has opened a trading app knows what that means, with nothing to decode first.",
+  },
+  {
+    label: "Show, don\u2019t tell",
+    body: "The copy stays short because the product walkthrough does the explaining. I filmed it in ScreenFlow so people could watch the feature work instead of reading about it.",
+  },
+  {
+    label: "Cutting through the noise",
+    body: "Token discovery is overwhelming, with too much happening at once. Spam filtering was the most important part of this launch, so the post ends on it: the reason to trust what you find.",
+  },
+]
+
+function XPostLink({ id, label }: { id: string; label: string }) {
+  return (
+    <a
+      href={`https://x.com/fomo/status/${id}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-red-400/60 hover:bg-red-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
+    >
+      {label}
+      <ArrowUpRight className="size-4" aria-hidden="true" />
+      <span className="sr-only">(opens in a new tab)</span>
+    </a>
+  )
+}
+
+function EmbeddedPost({ id }: { id: string }) {
+  return (
+    <div data-theme="dark" className="ondo-tweet">
+      <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-white/[0.04]" aria-hidden="true" />}>
+        <Tweet id={id} />
+      </Suspense>
+    </div>
+  )
+}
+
 function ReasonList({ items }: { items: { label: string; body: string }[] }) {
   return (
     <dl className="flex flex-col gap-5">
@@ -69,7 +109,7 @@ export function RetailCopywriting() {
       </h2>
       <p className="mt-5 max-w-3xl text-lg leading-8 text-pretty text-white">
         Retail copy has to be clear enough for someone seeing a brand for the first time and accurate enough to get
-        through compliance. Here are two examples from fomo.
+        through compliance. Here are three examples from fomo.
       </p>
 
       <div className="mt-10 flex flex-col gap-6">
@@ -101,23 +141,23 @@ export function RetailCopywriting() {
               title="TWAP orders on fomo"
               body="A feature thread that explains a pro trading tool to a retail audience and handles the compliance details in the same thread."
             />
-            <div data-theme="dark" className="ondo-tweet">
-              <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-white/[0.04]" aria-hidden="true" />}>
-                <Tweet id="2117349665377333708" />
-              </Suspense>
-            </div>
-            <a
-              href="https://x.com/fomo/status/2117349665377333708"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-red-400/60 hover:bg-red-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
-            >
-              View the thread on X
-              <ArrowUpRight className="size-4" aria-hidden="true" />
-              <span className="sr-only">(opens in a new tab)</span>
-            </a>
+            <EmbeddedPost id="2117349665377333708" />
+            <XPostLink id="2117349665377333708" label="View the thread on X" />
           </div>
           <ReasonList items={twapReasons} />
+        </article>
+
+        <article className="grid gap-8 rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-8 lg:grid-cols-2 lg:gap-12">
+          <div className="flex flex-col gap-6">
+            <CardIntro
+              kicker="Product launch"
+              title="Web Discovery on fomo"
+              body="A launch post that keeps the copy to two lines and lets a product walkthrough video show how the feature works."
+            />
+            <EmbeddedPost id="2115172248801919186" />
+            <XPostLink id="2115172248801919186" label="View the post on X" />
+          </div>
+          <ReasonList items={webDiscoveryReasons} />
         </article>
       </div>
     </section>
