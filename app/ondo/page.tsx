@@ -12,6 +12,8 @@ export const metadata: Metadata = {
   title: "Copywriting for Ondo Finance | Kelly Reddington",
   description:
     "Copywriting work by Kelly Reddington across WisdomTree, Kraken, and Solana Foundation, prepared for the Ondo Finance Senior Copywriter role.",
+  // video.twimg.com rejects embedded X videos (403) when a third-party referrer is sent
+  referrer: "no-referrer",
   robots: {
     index: false,
     follow: false,
