@@ -1,6 +1,7 @@
 import { Suspense } from "react"
 import { Tweet } from "react-tweet"
 import { FounderSlideshow, type FounderSlide } from "@/components/ondo/founder-slideshow"
+import { interviewGuides } from "@/components/ondo/interview-guides"
 
 const disciplines = ["Scripts & response prompts", "Product marketing", "Campaign concepting", "Creative direction"]
 
@@ -49,6 +50,7 @@ export function VideoCampaigns() {
   const slides: FounderSlide[] = videos.map((video) => ({
     ...video,
     href: `https://x.com/solana/status/${video.id}`,
+    guide: interviewGuides[video.company.toLowerCase()],
     embed: (
       <Suspense fallback={<EmbedLoading />}>
         <Tweet id={video.id} />

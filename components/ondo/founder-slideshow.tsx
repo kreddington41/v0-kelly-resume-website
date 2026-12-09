@@ -2,6 +2,8 @@
 
 import { useState, type ReactNode } from "react"
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react"
+import { InterviewGuidePanel } from "@/components/ondo/interview-guide-panel"
+import type { InterviewGuide } from "@/components/ondo/interview-guides"
 
 export type FounderSlide = {
   id: string
@@ -10,6 +12,7 @@ export type FounderSlide = {
   descriptor: string
   href: string
   embed: ReactNode
+  guide?: InterviewGuide
 }
 
 export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
@@ -78,6 +81,8 @@ export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
         <div key={active.id} data-theme="dark" className="founder-embed mx-auto w-full max-w-[550px]">
           {active.embed}
         </div>
+
+        {active.guide ? <InterviewGuidePanel key={`guide-${active.id}`} guide={active.guide} company={active.company} /> : null}
       </div>
 
       <div className="flex items-center justify-between border-t border-white/10 pt-4">
