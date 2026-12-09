@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react"
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react"
 import { InterviewGuidePanel } from "@/components/ondo/interview-guide-panel"
+import { InterviewPdfSheet } from "@/components/ondo/interview-pdf-sheet"
 import type { InterviewGuide } from "@/components/ondo/interview-guides"
 
 export type FounderSlide = {
@@ -13,6 +14,7 @@ export type FounderSlide = {
   href: string
   embed: ReactNode
   guide?: InterviewGuide
+  pdf?: string
 }
 
 export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
@@ -66,6 +68,8 @@ export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
             </p>
             <p className="text-sm leading-6 text-white/75">{active.descriptor}</p>
           </div>
+          <div className="flex flex-wrap items-center gap-4">
+          {active.pdf ? <InterviewPdfSheet pdf={active.pdf} company={active.company} founder={active.founder} /> : null}
           <a
             href={active.href}
             target="_blank"
@@ -76,6 +80,7 @@ export function FounderSlideshow({ slides }: { slides: FounderSlide[] }) {
             <ArrowUpRight className="size-4" aria-hidden="true" />
             <span className="sr-only">(opens in a new tab)</span>
           </a>
+          </div>
         </div>
 
         <div key={active.id} data-theme="dark" className="founder-embed mx-auto w-full max-w-[550px]">

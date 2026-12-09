@@ -51,6 +51,7 @@ export function VideoCampaigns() {
     ...video,
     href: `https://x.com/solana/status/${video.id}`,
     guide: interviewGuides[video.company.toLowerCase()],
+    pdf: `/interview-guides/${video.company.toLowerCase()}.pdf`,
     embed: (
       <Suspense fallback={<EmbedLoading />}>
         <Tweet id={video.id} />
