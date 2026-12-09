@@ -10,6 +10,10 @@ export function OndoHero() {
         Real-world assets deserve <span className="text-red-500">real-world words.</span>
       </h1>
 
+      <p className="mt-5 max-w-3xl text-xl font-medium leading-snug text-white text-balance sm:text-2xl">
+        Words that resonate with retail, build authority with institutions, and compel action with both audiences.
+      </p>
+
       <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85 text-pretty">
   I take complex financial and technical ideas and make them simple, accurate, and memorable. My experience
   across a regulated asset manager (WisdomTree), a Tier 1 global crypto exchange (Kraken), and a blockchain
