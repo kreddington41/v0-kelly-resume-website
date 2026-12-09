@@ -7,6 +7,7 @@ import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
 import { VoiceSystems } from "@/components/ondo/voice-systems"
 import { FreeYourFiat } from "@/components/ondo/free-your-fiat"
 import { WhyOndo } from "@/components/ondo/why-ondo"
+import { RetailCopywriting } from "@/components/ondo/retail-copywriting"
 
 export const metadata: Metadata = {
   title: "Copywriting for Ondo Finance | Kelly Reddington",
@@ -48,9 +49,11 @@ export default function OndoPage() {
 
         <VoiceSystems />
 
+        <RetailCopywriting />
+
         <RetailLifecycle />
 
-  <WhyOndo />
+        <WhyOndo />
 
         <footer className="mt-20 border-t border-white/15 pt-8 text-center">
           <p className="text-gray-300">© {footerYear} Kelly Reddington. All rights reserved.</p>
