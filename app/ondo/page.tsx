@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { CryptoCopywriting } from "@/components/crypto-copywriting"
+import { VideoCampaigns } from "@/components/ondo/video-campaigns"
 import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
@@ -159,6 +160,8 @@ export default function OndoPage() {
             ))}
           </ul>
         </WorkSection>
+
+        <VideoCampaigns />
 
         <section id="spec-piece" aria-labelledby="spec-piece-heading" className="mt-16 border-t border-white/15 pt-10">
           <div className="max-w-3xl">
