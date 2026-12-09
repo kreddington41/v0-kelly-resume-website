@@ -6,7 +6,7 @@ const TWEET_ID = "2049881465811251663"
 const narrative = [
   {
     beat: "Problem",
-    body: "Everyone knows flatpack furniture: a box of parts, vague directions, and an evening of figuring it out yourself. Launching a startup feels the same.",
+    body: "Everyone knows IKEA flatpack furniture: a box of parts, vague directions, and an evening of figuring it out yourself. Launching a startup feels the same.",
   },
   {
     beat: "Agitate",
