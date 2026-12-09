@@ -3,6 +3,7 @@ import { CryptoCopywriting } from "@/components/crypto-copywriting"
 import { VideoCampaigns } from "@/components/ondo/video-campaigns"
 import { OndoHero } from "@/components/ondo/ondo-hero"
 import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
+import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
 import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
@@ -106,25 +107,7 @@ export default function OndoPage() {
 
         <RetailLifecycle />
 
-        <WorkSection
-          id="campaigns-web"
-          label="Campaigns & web"
-          heading="Campaigns, demand gen, and full site overhauls"
-          asset={
-            <PlaceholderAsset
-              title="Campaign + website work"
-              note="Swap in campaign concepts, emails, demand gen ads, or the WisdomTree Prime and Kraken Institutional site redesigns."
-            />
-          }
-        >
-          <p>
-            Collaborated with design teams on campaign concepts, emails, demand gen ads, and full website overhauls for
-            WisdomTree Prime and Kraken Institutional.
-          </p>
-          <p className="border-l border-red-500/50 pl-5 text-sm leading-7 text-white/75">
-            [Placeholder] A line on the brief, the audience, and what changed after launch.
-          </p>
-        </WorkSection>
+        <Kraken360Launch />
 
         <WorkSection
           id="tokenization-storytelling"
