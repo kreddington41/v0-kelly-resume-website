@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { CryptoCopywriting } from "@/components/crypto-copywriting"
 import { VideoCampaigns } from "@/components/ondo/video-campaigns"
+import { OndoHero } from "@/components/ondo/ondo-hero"
 import { PlaceholderAsset, WorkSection } from "@/components/ondo/work-section"
 
 export const metadata: Metadata = {
@@ -53,21 +54,7 @@ export default function OndoPage() {
           </span>
         </header>
 
-        <section className="max-w-4xl py-8 sm:py-12">
-          <div className="mb-8 flex items-center gap-3 text-xs font-medium tracking-[0.24em] text-red-300 uppercase">
-            <span className="h-px w-10 bg-red-500" />
-            Specifically created for Ondo Finance
-          </div>
-          <h1 className="max-w-3xl text-3xl font-semibold leading-[1.02] tracking-[-0.04em] text-balance sm:text-4xl lg:text-5xl">
-            Copy for a regulated asset manager, a Tier 1 exchange, and a blockchain foundation.
-          </h1>
-          <p className="mt-6 max-w-2xl leading-8 text-white/85 text-pretty">
-            I&apos;ve written for WisdomTree, Kraken, and the Solana Foundation, which means I&apos;ve spent years at the
-            exact intersection Ondo is building on: traditional finance moving onchain. Bringing real-world assets to
-            everyone takes copy that is clear enough for retail, precise enough for institutions, and clean enough to
-            clear compliance on the first pass.
-          </p>
-        </section>
+        <OndoHero />
 
         <div className="mt-10 overflow-hidden rounded-2xl border border-white/15">
           <CryptoCopywriting />
