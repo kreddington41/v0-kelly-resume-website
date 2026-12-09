@@ -5,7 +5,6 @@ import { OndoHero } from "@/components/ondo/ondo-hero"
 import { RetailLifecycle } from "@/components/ondo/retail-lifecycle"
 import { Kraken360Launch } from "@/components/ondo/kraken-360-launch"
 import { VoiceSystems } from "@/components/ondo/voice-systems"
-import { JobBrief } from "@/components/ondo/job-brief"
 
 export const metadata: Metadata = {
   title: "Copywriting for Ondo Finance | Kelly Reddington",
@@ -34,13 +33,6 @@ export default function OndoPage() {
         </header>
 
         <OndoHero />
-
-        <JobBrief
-          className="mt-4"
-          quotes={[
-            "Break down complex ideas, such as tokenization, onchain settlement, and yield, into plain language with no filler or jargon.",
-          ]}
-        />
 
         <div className="mt-6 overflow-hidden rounded-2xl border border-white/15">
           <CryptoCopywriting />

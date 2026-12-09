@@ -2,7 +2,6 @@ import { Suspense } from "react"
 import { Tweet } from "react-tweet"
 import { FounderSlideshow, type FounderSlide } from "@/components/ondo/founder-slideshow"
 import { interviewGuides } from "@/components/ondo/interview-guides"
-import { JobBrief } from "@/components/ondo/job-brief"
 
 const disciplines = ["Scripts & response prompts", "Product marketing", "Campaign concepting", "Creative direction"]
 
@@ -87,9 +86,7 @@ export function VideoCampaigns() {
     <section id="video-campaigns" aria-labelledby="video-campaigns-heading" className="mt-16 border-t border-white/15 pt-10">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
         <div className="lg:sticky lg:top-10">
-          <JobBrief
-            quotes={["A high level of craft in all facets of your writing, from in-product to short and long-form scripts."]}
-          />
+
           <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Video campaigns</p>
           <h2 id="video-campaigns-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
             Solana ecosystem founder stories
