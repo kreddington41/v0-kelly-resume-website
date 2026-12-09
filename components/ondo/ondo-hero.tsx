@@ -11,7 +11,9 @@ export function OndoHero() {
       </h1>
 
       <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85 text-pretty">
-        I write the sentences between Wall Street and the chain, for WisdomTree, Kraken, and the Solana Foundation.
+        I write the sentences between Wall Street and the chain. My experience across a regulated asset manager
+        (WisdomTree), a Tier 1 global crypto exchange (Kraken), and a blockchain foundation (Solana Foundation) allows
+        me to bring both institutional and retail perspectives to financial product messaging.
       </p>
     </section>
   )
