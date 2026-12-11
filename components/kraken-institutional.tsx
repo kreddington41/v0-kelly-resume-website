@@ -178,6 +178,13 @@ export function KrakenInstitutional() {
             seven product pods, translating complex crypto and financial infrastructure into clear institutional
             narratives.
           </p>
+          <a
+            href="/kraken"
+            className="inline-flex items-center gap-2 mt-6 rounded-full border border-red-500/40 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-red-500/10"
+          >
+            Read the Kraken Institutional web overhaul case study
+            <ChevronRight className="w-4 h-4" aria-hidden="true" />
+          </a>
 
           {/* Product Pods */}
           <div className="flex flex-wrap justify-center gap-2 mt-8 max-w-4xl mx-auto">
