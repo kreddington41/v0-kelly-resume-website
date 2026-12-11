@@ -1,13 +1,15 @@
 "use client"
 
 import { useEffect, useRef, useState, type KeyboardEvent } from "react"
-import { ArrowUpRight } from "lucide-react"
+import { ArrowUpRight, Play } from "lucide-react"
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { showcaseGroups, showcasePages } from "./showcase-pages"
 
 const imageDir = "/kraken/institutional"
 
 export function PageShowcase() {
   const [activeIndex, setActiveIndex] = useState(0)
+  const [testimonialOpen, setTestimonialOpen] = useState(false)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
   const scrollRef = useRef<HTMLDivElement>(null)
   const active = showcasePages[activeIndex]
@@ -147,6 +149,29 @@ export function PageShowcase() {
                     ))}
                   </video>
                 )}
+                {active.testimonial && (
+                  <button
+                    key={`${active.id}-testimonial`}
+                    type="button"
+                    onClick={() => setTestimonialOpen(true)}
+                    className="group absolute flex items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
+                    style={{
+                      left: `${active.testimonial.left}%`,
+                      top: `${active.testimonial.top}%`,
+                      width: `${active.testimonial.width}%`,
+                      aspectRatio: active.testimonial.aspectRatio,
+                      borderRadius: `${active.testimonial.radius}cqw`,
+                    }}
+                  >
+                    <span className="sr-only">Play video: {active.testimonial.title}</span>
+                    <span
+                      aria-hidden="true"
+                      className="flex size-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg ring-4 ring-black/40 transition-transform group-hover:scale-110"
+                    >
+                      <Play className="size-6 translate-x-0.5 fill-current" />
+                    </span>
+                  </button>
+                )}
               </div>
             </div>
           </div>
@@ -195,6 +220,25 @@ export function PageShowcase() {
           </div>
         </aside>
       </div>
+
+      {active.testimonial && (
+        <Dialog open={testimonialOpen} onOpenChange={setTestimonialOpen}>
+          <DialogContent className="max-w-[calc(100%-2rem)] gap-3 border-white/10 bg-[#0a0a0a] p-3 text-white sm:max-w-4xl [&>button]:text-white">
+            <div className="flex flex-col gap-1 px-2 pt-1 pr-10">
+              <DialogTitle className="text-base">{active.testimonial.title}</DialogTitle>
+              <DialogDescription className="text-white/60">{active.testimonial.description}</DialogDescription>
+            </div>
+            <video
+              src={active.testimonial.src}
+              controls
+              autoPlay
+              playsInline
+              preload="metadata"
+              className="aspect-video w-full rounded-lg bg-black"
+            />
+          </DialogContent>
+        </Dialog>
+      )}
     </section>
   )
 }

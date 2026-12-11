@@ -10,12 +10,24 @@ export type ShowcaseVideo = {
   fit: "contain" | "fill"
 }
 
+export type ShowcaseTestimonial = {
+  src: string
+  title: string
+  description: string
+  left: number
+  top: number
+  width: number
+  aspectRatio: string
+  radius: number
+}
+
 export type ShowcasePage = {
   id: string
   label: string
   url: string
   image: { base: string; width: number; height: number; alt: string }
   video?: ShowcaseVideo
+  testimonial?: ShowcaseTestimonial
   source: { label: string; href: string; note: string }
   icp: string
   concern: string
@@ -162,6 +174,16 @@ export const showcaseGroups: ShowcaseGroup[] = [
           aspectRatio: "826 / 464.812",
           radius: 1.3889,
           fit: "contain",
+        },
+        testimonial: {
+          src: `${cdn}/5ce3c0c1bae70aa72c587d5a4158effa81ee1d35.mp4`,
+          title: "Kraken x Bitmine",
+          description: "Tom Lee, Chairman of Bitmine, on trading with the Kraken OTC desk.",
+          left: 6.5278,
+          top: 36.888,
+          width: 42.7778,
+          aspectRatio: "616 / 346",
+          radius: 0.5556,
         },
         source: live("/otc"),
         icp: "High-net-worth individuals and institutions moving size that should not touch a public order book.",
