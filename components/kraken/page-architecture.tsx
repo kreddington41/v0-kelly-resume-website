@@ -30,7 +30,7 @@ export function PageArchitecture() {
     <section aria-labelledby="architecture-heading" className="mt-24 border-t border-white/10 pt-12">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
         <div className="flex flex-col gap-5">
-          <p className="text-xs font-semibold tracking-[0.2em] text-violet-400 uppercase">Information architecture</p>
+          <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">Information architecture</p>
           <h2 id="architecture-heading" className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
             One skeleton, tuned for each buyer
           </h2>
@@ -49,7 +49,7 @@ export function PageArchitecture() {
           {sequence.map((item, index) => (
             <li key={item.name} className="flex flex-col gap-2 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
               <div className="flex items-baseline gap-3">
-                <span className="font-mono text-sm text-violet-400" aria-hidden="true">
+                <span className="font-mono text-sm text-red-400" aria-hidden="true">
                   {index + 1}
                 </span>
                 <h3 className="font-semibold">{item.name}</h3>

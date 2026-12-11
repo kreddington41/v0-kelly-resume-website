@@ -42,7 +42,7 @@ const pillars = [
 export function StrategyPillars() {
   return (
     <section aria-labelledby="pillars-heading" className="mt-24 border-t border-white/10 pt-12">
-      <p className="text-xs font-semibold tracking-[0.2em] text-violet-400 uppercase">The approach</p>
+      <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">The approach</p>
       <h2 id="pillars-heading" className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
         Three questions every institution asks before it signs
       </h2>
@@ -58,7 +58,7 @@ export function StrategyPillars() {
             className="flex flex-col gap-5 rounded-2xl border border-white/10 bg-white/[0.03] p-6"
           >
             <div className="flex items-center gap-3">
-              <span className="flex size-10 items-center justify-center rounded-xl bg-violet-500/15 text-violet-300">
+              <span className="flex size-10 items-center justify-center rounded-xl bg-red-500/15 text-red-300">
                 <pillar.icon className="size-5" aria-hidden="true" />
               </span>
               <h3 className="text-xl font-semibold">{pillar.name}</h3>
@@ -74,7 +74,7 @@ export function StrategyPillars() {
               <ul className="flex flex-col gap-2">
                 {pillar.proof.map((item) => (
                   <li key={item} className="flex gap-2.5 text-sm leading-6 text-white/80">
-                    <span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-violet-400" aria-hidden="true" />
+                    <span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-red-400" aria-hidden="true" />
                     {item}
                   </li>
                 ))}

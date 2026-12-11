@@ -31,7 +31,7 @@ export function PositioningShift() {
     <section aria-labelledby="shift-heading" className="mt-24 border-t border-white/10 pt-12">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
         <div className="flex flex-col gap-5 lg:sticky lg:top-10 lg:self-start">
-          <p className="text-xs font-semibold tracking-[0.2em] text-violet-400 uppercase">The tension</p>
+          <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">The tension</p>
           <h2 id="shift-heading" className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
             Keep the credibility. Change the register.
           </h2>
@@ -50,7 +50,7 @@ export function PositioningShift() {
             <li key={shift.to} className="flex flex-col gap-3 border-b border-white/10 py-6 first:pt-0 last:border-b-0">
               <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xl font-medium sm:text-2xl">
                 <span className="text-white/40 line-through decoration-white/25">{shift.from}</span>
-                <span className="text-violet-400" aria-hidden="true">
+                <span className="text-red-400" aria-hidden="true">
                   {"\u2192"}
                 </span>
                 <span className="sr-only">became</span>

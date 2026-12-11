@@ -22,7 +22,7 @@ const footerYear = new Date().getFullYear()
 
 export default function KrakenPage() {
   return (
-    <main className="min-h-screen bg-[#0b0912] text-white">
+    <main className="min-h-screen bg-black text-white">
       <div className="mx-auto w-full max-w-6xl px-6 py-8 sm:px-10 sm:py-10 lg:px-16">
         <header className="flex items-center justify-between">
           <a href="/" className="text-lg font-semibold tracking-[-0.03em] text-white">
@@ -30,7 +30,7 @@ export default function KrakenPage() {
           </a>
           <a
             href="/#kraken-institutional"
-            className="rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-white/80 transition-colors hover:border-violet-400/60 hover:text-white"
+            className="rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-white/80 transition-colors hover:border-red-400/60 hover:text-white"
           >
             Back to portfolio
           </a>

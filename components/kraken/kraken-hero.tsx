@@ -8,7 +8,7 @@ const facts = [
 export function KrakenHero() {
   return (
     <section aria-labelledby="kraken-hero-heading" className="pt-16 pb-4 sm:pt-24">
-      <p className="text-xs font-semibold tracking-[0.2em] text-violet-400 uppercase">
+      <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">
         Case study · Kraken Institutional
       </p>
       <h1
@@ -25,7 +25,7 @@ export function KrakenHero() {
 
       <dl className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
         {facts.map((fact) => (
-          <div key={fact.term} className="flex flex-col gap-2 bg-[#0b0912] p-5">
+          <div key={fact.term} className="flex flex-col gap-2 bg-black p-5">
             <dt className="text-xs font-medium tracking-[0.16em] text-white/50 uppercase">{fact.term}</dt>
             <dd className="leading-6 text-white/90">{fact.detail}</dd>
           </div>

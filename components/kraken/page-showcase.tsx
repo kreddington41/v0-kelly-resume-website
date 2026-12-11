@@ -36,7 +36,7 @@ export function PageShowcase() {
 
   return (
     <section aria-labelledby="showcase-heading" className="mt-24 border-t border-white/10 pt-12">
-      <p className="text-xs font-semibold tracking-[0.2em] text-violet-400 uppercase">The pages</p>
+      <p className="text-xs font-semibold tracking-[0.2em] text-red-400 uppercase">The pages</p>
       <h2 id="showcase-heading" className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
         {showcasePages.length} pages, one brand
       </h2>
@@ -70,9 +70,9 @@ export function PageShowcase() {
                     tabIndex={selected ? 0 : -1}
                     onClick={() => setActiveIndex(index)}
                     onKeyDown={(event) => handleKeyDown(event, index)}
-                    className={`rounded-xl border px-3.5 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400 ${
+                    className={`rounded-xl border px-3.5 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400 ${
                       selected
-                        ? "border-violet-500 bg-violet-600 text-white"
+                        ? "border-red-500 bg-red-600 text-white"
                         : "border-white/15 text-white/70 hover:border-white/30 hover:text-white"
                     }`}
                   >
@@ -92,14 +92,14 @@ export function PageShowcase() {
         className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)]"
       >
         <div className="flex flex-col gap-3">
-          <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#14111d] shadow-[0_30px_80px_-30px_rgba(123,97,255,0.35)]">
-            <div className="flex items-center gap-3 border-b border-white/10 bg-[#100d18] px-4 py-2.5">
+          <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#111111] shadow-[0_30px_80px_-30px_rgba(239,68,68,0.22)]">
+            <div className="flex items-center gap-3 border-b border-white/10 bg-[#0a0a0a] px-4 py-2.5">
               <span className="flex gap-1.5" aria-hidden="true">
                 <span className="size-2.5 rounded-full bg-white/15" />
                 <span className="size-2.5 rounded-full bg-white/15" />
                 <span className="size-2.5 rounded-full bg-white/15" />
               </span>
-              <span className="flex-1 truncate rounded-md border border-white/10 bg-[#0b0912] px-3 py-1 text-xs text-white/60">
+              <span className="flex-1 truncate rounded-md border border-white/10 bg-black px-3 py-1 text-xs text-white/60">
                 {active.url}
               </span>
             </div>
@@ -107,7 +107,7 @@ export function PageShowcase() {
               ref={scrollRef}
               tabIndex={0}
               aria-label={`Scrollable capture of ${active.label} page`}
-              className="max-h-[min(78vh,820px)] overflow-y-auto overscroll-contain focus-visible:outline-2 focus-visible:outline-violet-400"
+              className="max-h-[min(78vh,820px)] overflow-y-auto overscroll-contain focus-visible:outline-2 focus-visible:outline-red-400"
             >
               <div className="relative [container-type:inline-size]">
                 {/* eslint-disable-next-line @next/next/no-img-element -- srcset keeps the 2x capture sharp on retina screens */}
@@ -125,7 +125,7 @@ export function PageShowcase() {
                 {active.video && (
                   <video
                     key={`${active.id}-video`}
-                    className="absolute overflow-hidden bg-[#0b0912] motion-reduce:hidden"
+                    className="absolute overflow-hidden bg-black motion-reduce:hidden"
                     style={{
                       left: `${active.video.left}%`,
                       top: `${active.video.top}%`,
@@ -156,7 +156,7 @@ export function PageShowcase() {
               href={active.source.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-violet-300 underline decoration-violet-300/40 underline-offset-4 hover:decoration-violet-300"
+              className="inline-flex items-center gap-1 text-red-300 underline decoration-red-300/40 underline-offset-4 hover:decoration-red-300"
             >
               {active.source.label}
               <ArrowUpRight className="size-4" aria-hidden="true" />
@@ -173,11 +173,11 @@ export function PageShowcase() {
 
           <dl className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
             <div className="flex flex-col gap-1">
-              <dt className="text-xs font-medium tracking-[0.16em] text-violet-400 uppercase">Who it&apos;s for</dt>
+              <dt className="text-xs font-medium tracking-[0.16em] text-red-400 uppercase">Who it&apos;s for</dt>
               <dd className="leading-7 text-white/85">{active.icp}</dd>
             </div>
             <div className="flex flex-col gap-1">
-              <dt className="text-xs font-medium tracking-[0.16em] text-violet-400 uppercase">What they&apos;re weighing</dt>
+              <dt className="text-xs font-medium tracking-[0.16em] text-red-400 uppercase">What they&apos;re weighing</dt>
               <dd className="leading-7 text-white/85">{active.concern}</dd>
             </div>
           </dl>
@@ -187,7 +187,7 @@ export function PageShowcase() {
             <ul className="flex flex-col gap-4">
               {active.decisions.map((decision) => (
                 <li key={decision} className="flex gap-3 leading-7 text-white/80">
-                  <span className="mt-3 h-px w-4 shrink-0 bg-violet-400" aria-hidden="true" />
+                  <span className="mt-3 h-px w-4 shrink-0 bg-red-400" aria-hidden="true" />
                   <span>{decision}</span>
                 </li>
               ))}
