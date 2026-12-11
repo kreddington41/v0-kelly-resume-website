@@ -44,8 +44,8 @@ export default function KrakenPage() {
 
         <footer className="mt-24 flex flex-col gap-4 border-t border-white/10 pt-8">
           <p className="max-w-3xl text-sm leading-6 text-white/50">
-            Pages shown as published on kraken.com. Hedge Funds and Asset Managers are rebuilt from Internet Archive
-            snapshots. Kraken and all page content are the property of Payward, Inc. and are shown here for portfolio
+            Pages shown as published on kraken.com. Where a page has since changed, it is rebuilt from an Internet
+            Archive snapshot, noted under each capture. Kraken and all page content are the property of Payward, Inc. and are shown here for portfolio
             purposes only.
           </p>
           <p className="text-sm text-white/50">© {footerYear} Kelly Reddington. All rights reserved.</p>
