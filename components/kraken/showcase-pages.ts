@@ -10,6 +10,7 @@ export type ShowcaseVideo = {
   fit: "contain" | "fill" | "cover"
   position?: string
   blend?: "screen"
+  background?: string
 }
 
 export type ShowcaseTestimonial = {
@@ -29,6 +30,7 @@ export type ShowcasePage = {
   url: string
   image: { base: string; width: number; height: number; alt: string }
   video?: ShowcaseVideo
+  secondaryVideo?: ShowcaseVideo
   testimonial?: ShowcaseTestimonial
   source: { label: string; href: string; note: string }
   icp: string
@@ -138,6 +140,21 @@ export const showcaseGroups: ShowcaseGroup[] = [
           aspectRatio: "1100 / 544",
           radius: 2.2222,
           fit: "fill",
+        },
+        secondaryVideo: {
+          sources: [
+            { src: `${local}/kraken-prime-features.webm`, type: "video/webm" },
+            { src: `${cdn}/1822f4280e957742997c6553ab0e2d0d18705979.webm`, type: "video/webm" },
+          ],
+          poster: `${local}/kraken-prime-features-poster.jpg`,
+          label: "Kraken Prime badge animating into its five features",
+          left: 25,
+          top: 15.7104,
+          width: 50,
+          aspectRatio: "2348 / 1160",
+          radius: 0,
+          fit: "contain",
+          background: "#0c0612",
         },
         source: live("/prime"),
         icp: "Funds and allocators who want execution, custody, and financing from a single prime relationship.",

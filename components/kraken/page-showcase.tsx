@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from "react"
 import { ArrowUpRight, Play } from "lucide-react"
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
-import { showcaseGroups, showcasePages } from "./showcase-pages"
+import { showcaseGroups, showcasePages, type ShowcaseVideo } from "./showcase-pages"
 
 const imageDir = "/kraken/institutional"
 
@@ -12,6 +12,37 @@ function startMutedLoop(video: HTMLVideoElement | null) {
   if (!video) return
   video.muted = true
   video.play().catch(() => {})
+}
+
+function OverlayVideo({ video }: { video: ShowcaseVideo }) {
+  return (
+    <video
+      ref={startMutedLoop}
+      className={`absolute overflow-hidden motion-reduce:hidden ${video.blend || video.background ? "" : "bg-black"}`}
+      style={{
+        left: `${video.left}%`,
+        top: `${video.top}%`,
+        width: `${video.width}%`,
+        aspectRatio: video.aspectRatio,
+        borderRadius: `${video.radius}cqw`,
+        objectFit: video.fit,
+        objectPosition: video.position,
+        mixBlendMode: video.blend,
+        backgroundColor: video.background,
+      }}
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      poster={video.poster}
+      aria-label={video.label}
+    >
+      {video.sources.map((source) => (
+        <source key={source.src} src={source.src} type={source.type} />
+      ))}
+    </video>
+  )
 }
 
 export function PageShowcase() {
@@ -131,33 +162,9 @@ export function PageShowcase() {
                   decoding="async"
                   className="block h-auto w-full"
                 />
-                {active.video && (
-                  <video
-                    key={`${active.id}-video`}
-                    ref={startMutedLoop}
-                    className={`absolute overflow-hidden motion-reduce:hidden ${active.video.blend ? "" : "bg-black"}`}
-                    style={{
-                      left: `${active.video.left}%`,
-                      top: `${active.video.top}%`,
-                      width: `${active.video.width}%`,
-                      aspectRatio: active.video.aspectRatio,
-                      borderRadius: `${active.video.radius}cqw`,
-                      objectFit: active.video.fit,
-                      objectPosition: active.video.position,
-                      mixBlendMode: active.video.blend,
-                    }}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    preload="metadata"
-                    poster={active.video.poster}
-                    aria-label={active.video.label}
-                  >
-                    {active.video.sources.map((source) => (
-                      <source key={source.src} src={source.src} type={source.type} />
-                    ))}
-                  </video>
+                {active.video && <OverlayVideo key={`${active.id}-video`} video={active.video} />}
+                {active.secondaryVideo && (
+                  <OverlayVideo key={`${active.id}-secondary-video`} video={active.secondaryVideo} />
                 )}
                 {active.testimonial && (
                   <button
