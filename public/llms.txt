@@ -14,10 +14,27 @@
 
 ## Featured work on this site
 
-- Solana Foundation
-- Kraken Institutional
-- WisdomTree
-- DataVIS, ASO, copywriting, and GEO case studies
+- [Portfolio home](https://kellyreddington.xyz/): overview of Kelly's work for the Solana Foundation, Kraken Institutional, WisdomTree, and Ondo, plus DataVIS, ASO, copywriting, and GEO case studies
+- [Kraken Institutional web overhaul](https://kellyreddington.xyz/kraken): case study of Kelly's first project at Kraken
+
+## Case study: Kraken Institutional web overhaul
+
+URL: https://kellyreddington.xyz/kraken
+
+Role: Senior Product Marketing, Kraken Institutional. Kelly rewrote the copy and rebuilt the information architecture, branding, and page layout of the Kraken Institutional web presence.
+
+Goal: reposition Kraken, a crypto-native exchange, as a mature, trusted authority for institutional capital without losing the credibility of its crypto-native roots.
+
+Audiences: hedge funds, asset managers, corporations, market makers, ETP issuers, venture capitalists, governments, and protocol teams.
+
+Approach:
+- Every headline, section, and proof point had to answer one of three buyer questions: trust ("Will my assets be safe, and will this counterparty still be here?"), transparency ("Can I see how this works well enough to defend it to my board?"), and operational efficiency ("How many vendors, integrations, and approvals will this take?").
+- The language shifted from crypto shorthand to institutional vocabulary, and from adjectives to verifiable specifics such as latency, uptime, regulated entities, and segregated custody.
+- Each ideal customer profile got its own landing page built on one shared skeleton: promise, proof, capabilities, workflows, related products, and a qualified conversation form.
+
+The page showcases 14 institutional pages Kelly wrote: the Institutions hub, Prime, Custody, OTC, Hedge Funds, Asset Managers, Corporations, Market Makers, ETP Issuers, Venture Capitalists, Governments, Kraken 360, Protocols, and Protocol Investment. Each page includes notes on who it was written for and why the copy reads the way it does.
+
+Kraken and all Kraken page content are the property of Payward, Inc. and are shown for portfolio purposes only.
 
 ## Links
 
