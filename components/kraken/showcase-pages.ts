@@ -7,7 +7,9 @@ export type ShowcaseVideo = {
   width: number
   aspectRatio: string
   radius: number
-  fit: "contain" | "fill"
+  fit: "contain" | "fill" | "cover"
+  position?: string
+  blend?: "screen"
 }
 
 export type ShowcaseTestimonial = {
@@ -71,6 +73,22 @@ export const showcaseGroups: ShowcaseGroup[] = [
         label: "Institutions hub",
         url: "kraken.com/institutions",
         image: capture("kraken-institutions", 6669, "Powering secure access to crypto markets since 2011"),
+        video: {
+          sources: [
+            { src: `${local}/kraken-prime-loop.webm`, type: "video/webm" },
+            { src: `${cdn}/f7464e775b84fd78f5ded8d8e9a16b74f4040344.webm`, type: "video/webm" },
+          ],
+          poster: `${local}/kraken-institutions-video-poster.jpg`,
+          label: "Kraken Prime animation in the hub offerings card",
+          left: 11.8056,
+          top: 20.7228,
+          width: 76.3889,
+          aspectRatio: "1100 / 380",
+          radius: 0,
+          fit: "cover",
+          position: "center top",
+          blend: "screen",
+        },
         source: archived(
           "July 4",
           "https://web.archive.org/web/20260704164149/https://www.kraken.com/institutions",
@@ -85,6 +103,7 @@ export const showcaseGroups: ShowcaseGroup[] = [
           "Kraken 360 and CF Benchmarks sit on the hub as their own moments, signalling breadth beyond trading.",
         ],
       },
+      /* Hidden for now: a pre-existing page Kelly did not write. Kept to possibly return as a "before" example.
       {
         id: "exchange",
         label: "Exchange",
@@ -100,6 +119,7 @@ export const showcaseGroups: ShowcaseGroup[] = [
           "Spot and futures each get a plain-English promise, \u201CAccess the crypto market\u201D and \u201CManage risk, invest on your own terms,\u201D rather than product jargon.",
         ],
       },
+      */
       {
         id: "prime",
         label: "Prime",
@@ -238,6 +258,7 @@ export const showcaseGroups: ShowcaseGroup[] = [
           "Market data is framed as \u201Ctransparent, granular\u201D and tied to portfolio modeling, pricing, and research, which is how this buyer works.",
         ],
       },
+      /* Hidden for now: a pre-existing page Kelly did not write. Kept to possibly return as a "before" example.
       {
         id: "banks",
         label: "Banks & Brokers",
@@ -254,6 +275,7 @@ export const showcaseGroups: ShowcaseGroup[] = [
           "Kraken Embed and Crypto-as-a-Service are positioned as \u201Cwithout the regulatory hurdles or operational headaches.\u201D",
         ],
       },
+      */
       {
         id: "corporations",
         label: "Corporations",

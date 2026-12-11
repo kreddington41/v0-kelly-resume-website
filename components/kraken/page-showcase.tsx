@@ -7,6 +7,13 @@ import { showcaseGroups, showcasePages } from "./showcase-pages"
 
 const imageDir = "/kraken/institutional"
 
+// The autoplay attribute alone does not start a video swapped in on tab change, so start it explicitly.
+function startMutedLoop(video: HTMLVideoElement | null) {
+  if (!video) return
+  video.muted = true
+  video.play().catch(() => {})
+}
+
 export function PageShowcase() {
   const [activeIndex, setActiveIndex] = useState(0)
   const [testimonialOpen, setTestimonialOpen] = useState(false)
@@ -127,7 +134,8 @@ export function PageShowcase() {
                 {active.video && (
                   <video
                     key={`${active.id}-video`}
-                    className="absolute overflow-hidden bg-black motion-reduce:hidden"
+                    ref={startMutedLoop}
+                    className={`absolute overflow-hidden motion-reduce:hidden ${active.video.blend ? "" : "bg-black"}`}
                     style={{
                       left: `${active.video.left}%`,
                       top: `${active.video.top}%`,
@@ -135,6 +143,8 @@ export function PageShowcase() {
                       aspectRatio: active.video.aspectRatio,
                       borderRadius: `${active.video.radius}cqw`,
                       objectFit: active.video.fit,
+                      objectPosition: active.video.position,
+                      mixBlendMode: active.video.blend,
                     }}
                     autoPlay
                     muted
